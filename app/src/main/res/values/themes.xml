@@ -1,0 +1,27 @@
+<resources>
+    <style name="Theme.PasarJayaGame" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#6200EE</item>
+        <item name="colorPrimaryVariant">#3700B3</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#03DAC6</item>
+        <item name="android:statusBarColor">#3700B3</item>
+
+        <item name="android:fontFamily">@font/lexend</item>
+
+        <item name="textAppearanceButton">@style/MyCustomButtonText</item>
+
+        <item name="textAppearanceHeadline6">@style/MyCustomHeaderText</item>
+    </style>
+
+    <style name="MyCustomButtonText" parent="TextAppearance.MaterialComponents.Button">
+        <item name="android:fontFamily">@font/lexend</item>
+        <item name="fontFamily">@font/lexend</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <style name="MyCustomHeaderText" parent="TextAppearance.MaterialComponents.Headline6">
+        <item name="android:fontFamily">@font/lexend</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+</resources>

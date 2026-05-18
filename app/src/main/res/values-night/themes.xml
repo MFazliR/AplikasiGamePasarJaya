@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Nama style ini HARUS SAMA dengan yang dipanggil di Manifest -->
+    <style name="Theme.PasarJayaGame" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Warna dasar -->
+        <item name="colorPrimary">#6200EE</item>
+        <item name="colorPrimaryVariant">#3700B3</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#03DAC6</item>
+        <item name="android:statusBarColor">#3700B3</item>
+    </style>
+</resources>

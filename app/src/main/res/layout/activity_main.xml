@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FDF6E3">
+
+    <!-- 1. TAMPILAN MENU UTAMA -->
+    <LinearLayout
+        android:id="@+id/layoutMenuAwal"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:visibility="visible">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="PASAR JAYA GAME"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:textColor="#5D4037"
+            android:layout_marginBottom="30dp"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnStart"
+            android:layout_width="250dp"
+            android:layout_height="70dp"
+            android:text="START GAME"
+            android:textSize="18sp"
+            app:cornerRadius="20dp"
+            android:layout_marginBottom="15dp"
+            android:textColor="@color/white"
+            android:backgroundTint="#9451f5"
+            app:strokeWidth="2dp"
+            app:strokeColor="#6d1de0"
+            android:textAppearance="@style/MyCustomButtonText"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnLeaderboard"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            android:layout_width="250dp"
+            android:layout_height="60dp"
+            android:textColor="#9c9583"
+            android:textAppearance="@style/MyCustomButtonText"
+            android:text="LOCAL LEADERBOARD"
+            android:textSize="14sp"
+            app:cornerRadius="20dp"
+            android:layout_marginBottom="15dp"
+            app:strokeWidth="2dp"
+            app:strokeColor="#ded6c1"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnExtra"
+            style="@style/Widget.MaterialComponents.Button.TextButton"
+            android:textAppearance="@style/MyCustomButtonText"
+            android:layout_width="250dp"
+            android:layout_height="60dp"
+            android:text="EXTRA"
+            app:cornerRadius="20dp"
+            android:textColor="#9c9583"
+            android:textSize="14sp"
+            app:strokeWidth="2dp"
+            app:strokeColor="#ded6c1"/>
+
+    </LinearLayout>
+
+    <!-- 2. TAMPILAN GAMEPLAY -->
+    <RelativeLayout
+        android:id="@+id/layoutGameplay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone">
+
+        <!-- Countdown Overlay for Start -->
+        <TextView
+            android:id="@+id/tvStartCountdown"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:textSize="120sp"
+            android:textStyle="bold"
+            android:textColor="#9451f5"
+            android:elevation="10dp"
+            android:visibility="gone" />
+
+        <ImageView
+            android:id="@+id/imgBackground"
+            android:layout_width="match_parent"
+            android:layout_height="250dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/bg_pasar" />
+
+        <LinearLayout
+            android:id="@+id/layoutSkor"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#CC000000"
+            android:padding="12dp"
+            android:orientation="horizontal"
+            android:weightSum="2">
+            <TextView
+                android:id="@+id/tvUang"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Uang: Rp 0"
+                android:textColor="#FFD700"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+            <TextView
+                android:id="@+id/tvTimer"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Waktu: 60s"
+                android:textColor="#FFFFFF"
+                android:textSize="18sp"
+                android:gravity="right"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <RelativeLayout
+            android:id="@+id/areaInteraksi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignBottom="@id/imgBackground"
+            android:layout_marginBottom="10dp">
+            <ImageView
+                android:id="@+id/imgKarakterIbu"
+                android:layout_width="140dp"
+                android:layout_height="170dp"
+                android:layout_marginLeft="16dp"
+                android:src="@drawable/karakter_ibu"
+                android:background="@android:color/transparent"
+                android:scaleType="fitCenter" />
+            <TextView
+                android:id="@+id/tvGelembungTeks"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_toRightOf="@id/imgKarakterIbu"
+                android:layout_centerVertical="true"
+                android:layout_marginRight="20dp"
+                android:background="@drawable/bg_bubble"
+                android:padding="12dp"
+                android:text="Saya mau beli..."
+                android:textColor="#5D4037"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+        </RelativeLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_below="@id/imgBackground"
+            android:background="#E6CCB2"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:padding="10dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="DAFTAR MENU - HARGA RP 15.000"
+                android:textColor="#5D4037"
+                android:textStyle="bold"
+                android:layout_marginBottom="10dp"/>
+
+            <GridLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:columnCount="2">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnNasiGoreng"
+                    style="@style/Widget.MaterialComponents.Button.UnelevatedButton"
+                    android:layout_width="160dp"
+                    android:layout_height="120dp"
+                    android:layout_margin="5dp"
+                    app:backgroundTint="#FFFFFF"
+                    app:icon="@drawable/nasi_goreng"
+                    app:iconGravity="top"
+                    app:iconSize="50dp"
+                    app:iconTint="@null"
+                    android:text="Nasi Goreng\nRp 15.000"
+                    android:textColor="#5D4037"
+                    android:textAllCaps="false"
+                    app:cornerRadius="15dp" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnMieAyam"
+                    style="@style/Widget.MaterialComponents.Button.UnelevatedButton"
+                    android:layout_width="160dp"
+                    android:layout_height="120dp"
+                    android:layout_margin="5dp"
+                    app:backgroundTint="#FFFFFF"
+                    app:icon="@drawable/mie_ayam"
+                    app:iconGravity="top"
+                    app:iconSize="50dp"
+                    app:iconTint="@null"
+                    android:text="Mie Ayam\nRp 15.000"
+                    android:textColor="#5D4037"
+                    android:textAllCaps="false"
+                    app:cornerRadius="15dp" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnSate"
+                    style="@style/Widget.MaterialComponents.Button.UnelevatedButton"
+                    android:layout_width="160dp"
+                    android:layout_height="120dp"
+                    android:layout_margin="5dp"
+                    app:backgroundTint="#FFFFFF"
+                    app:icon="@drawable/sate"
+                    app:iconGravity="top"
+                    app:iconSize="50dp"
+                    app:iconTint="@null"
+                    android:text="Sate\nRp 15.000"
+                    android:textColor="#5D4037"
+                    android:textAllCaps="false"
+                    app:cornerRadius="15dp" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnBakso"
+                    style="@style/Widget.MaterialComponents.Button.UnelevatedButton"
+                    android:layout_width="160dp"
+                    android:layout_height="120dp"
+                    android:layout_margin="5dp"
+                    app:backgroundTint="#FFFFFF"
+                    app:icon="@drawable/bakso"
+                    app:iconGravity="top"
+                    app:iconSize="50dp"
+                    app:iconTint="@null"
+                    android:text="Bakso\nRp 15.000"
+                    android:textColor="#5D4037"
+                    android:textAllCaps="false"
+                    app:cornerRadius="15dp" />
+            </GridLayout>
+        </LinearLayout>
+    </RelativeLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="10dp"
+        android:gravity="center"
+        android:text="© Rangga Ardi Firmansyah &amp; Muhammad Fazli Rabbani"
+        android:textColor="#5D4037"
+        android:textSize="10sp"
+        android:alpha="0.6"/>
+
+</RelativeLayout>
